@@ -1,1 +1,11 @@
-1
+#其他分支
+- https://github.com/lin260826/aiformove/blob/links/
+- https://github.com/lindong260817/good/blob/links/
+- https://github.com/gsdlkr09072/g/blob/links/
+- https://github.com/max260901/max260901/blob/links/
+- https://github.com/isrls260911a/iii/blob/links/
+- https://github.com/hselkfsl139/hslkdfj3/blob/links/
+- https://github.com/liujiamu687/aaa/blob/links/
+- https://github.com/liujiamu687/261005/blob/links/
+- https://github.com/enaorgjea0905/aiformove/blob/links/
+- https://github.com/jiamu260903/aiformove3/blob/links/

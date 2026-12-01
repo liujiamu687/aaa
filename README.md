@@ -1,1 +1,11 @@
 #其他分支
+- https://github.com/lin260826/aiformove/tree/links/
+- https://github.com/lindong260817/good/tree/links/
+- https://github.com/gsdlkr09072/g/tree/links/
+- https://github.com/max260901/aiformove2/tree/links/
+- https://github.com/isrls260911a/iii/tree/links/
+- https://github.com/hselkfsl139/hslkdfj3/tree/links/
+- https://github.com/liujiamu687/aaa/tree/links/
+- https://github.com/liujiamu687/261005/tree/links/
+- https://github.com/enaorgjea0905/aiformove/tree/links/
+- https://github.com/jiamu260903/aiformove3/tree/links/

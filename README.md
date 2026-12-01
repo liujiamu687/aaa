@@ -4,7 +4,17 @@
 - https://github.com/gsdlkr09072/g/tree/links/
 - https://github.com/max260901/aiformove2/tree/links/
 - https://github.com/isrls260911a/iii/tree/links/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.9/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.2/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.4/
 - https://github.com/hselkfsl139/hslkdfj3/tree/links/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.10/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.7/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.3/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.5/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.1/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.6/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.01.8/
 - https://github.com/liujiamu687/aaa/tree/links/
 - https://github.com/liujiamu687/261005/tree/links/
 - https://github.com/enaorgjea0905/aiformove/tree/links/

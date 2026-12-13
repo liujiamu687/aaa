@@ -1,1 +1,21 @@
-1
+#其他分支
+- https://github.com/lin260826/aiformove/tree/v2026.12.14.060206/
+- https://github.com/lin260826/aiformove/tree/links/
+- https://github.com/lindong260817/good/tree/links/
+- https://github.com/lindong260817/good/tree/v2026.12.14.060210/
+- https://github.com/gsdlkr09072/g/tree/v2026.12.14.060150/
+- https://github.com/gsdlkr09072/g/tree/links/
+- https://github.com/max260901/aiformove2/tree/v2026.12.14.060223/
+- https://github.com/max260901/aiformove2/tree/links/
+- https://github.com/isrls260911a/iii/tree/links/
+- https://github.com/isrls260911a/iii/tree/v2026.12.14.060158/
+- https://github.com/hselkfsl139/hslkdfj3/tree/links/
+- https://github.com/hselkfsl139/hslkdfj3/tree/v2026.12.14.060154/
+- https://github.com/liujiamu687/aaa/tree/v2026.12.14.060219/
+- https://github.com/liujiamu687/aaa/tree/links/
+- https://github.com/liujiamu687/261005/tree/v2026.12.14.060215/
+- https://github.com/liujiamu687/261005/tree/links/
+- https://github.com/enaorgjea0905/aiformove/tree/links/
+- https://github.com/enaorgjea0905/aiformove/tree/v2026.12.14.060145/
+- https://github.com/jiamu260903/aiformove3/tree/links/
+- https://github.com/jiamu260903/aiformove3/tree/v2026.12.14.060202/
